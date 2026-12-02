@@ -1,6 +1,5 @@
 # Solomonjoel1.github.io
 
-```markdown
 # Hi, I'm Joel 👋
 
 ### I use data to help Nigerian businesses grow, cut waste and make smarter decisions.
@@ -85,5 +84,5 @@ fetch("https://api.github.com/users/solomonjoel1/repos?per_page=100&sort=updated
 Stop guessing where your business is losing money. Let's find out.
 
 📧 [solomonjoel104@gmail.com] · 💼 [https://www.linkedin.com/in/joel-solomon-270b23281] · 📺 []
-```
+
 
