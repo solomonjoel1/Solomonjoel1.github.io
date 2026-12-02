@@ -42,6 +42,9 @@ h2::after{content:"";display:block;width:48px;height:3px;background:var(--accent
 .date{color:var(--accent);font-size:.82rem}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
 footer{text-align:center;color:var(--muted);padding:30px 20px;border-top:1px solid var(--line);font-size:.85rem}
+.hero-inner{display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap-reverse}
+.hero-text{flex:1 1 340px}
+.avatar{width:180px;height:180px;border-radius:50%;object-fit:cover;border:3px solid var(--accent)}
 </style>
 </head>
 <body>
@@ -58,12 +61,17 @@ footer{text-align:center;color:var(--muted);padding:30px 20px;border-top:1px sol
 </nav>
 
 <section id="home" class="hero">
-  <span class="badge">Data · Business · Operations Analytics</span>
-  <h1>I turn business data into clear, actionable decisions.</h1>
-  <p>I build dashboards, clean and model data, and track KPIs so teams can see what is happening in their operations and what to do next.</p>
-  <div class="tags"><span>Excel</span><span>SQL</span><span>Power BI</span><span>DAX</span><span>Power Query</span><span>Python (working)</span></div>
-  <a class="btn primary" href="#projects">View My Work</a>
-  <a class="btn ghost" href="#contact">Let's Talk</a>
+  <div class="hero-inner">
+    <div class="hero-text">
+      <span class="badge">Data · Business · Operations Analytics</span>
+      <h1>I turn business data into clear, actionable decisions.</h1>
+      <p>Operations and business analytics: dashboards, clean data and KPIs that show teams what is happening and what to do next.</p>
+      <div class="tags"><span>Excel</span><span>SQL</span><span>Power BI</span><span>DAX</span><span>Power Query</span></div>
+      <a class="btn primary" href="#projects">View My Work</a>
+      <a class="btn ghost" href="#contact">Let's Talk</a>
+    </div>
+    <img class="avatar" src="photo.jpg" alt="Joel Solomon">
+  </div>
 </section>
 
 <section id="about">
@@ -74,7 +82,7 @@ footer{text-align:center;color:var(--muted);padding:30px 20px;border-top:1px sol
   <p style="margin-top:14px">I'm currently deepening my technical skills and portfolio through ongoing education and professional development, to grow my career in data and business analytics with measurable impact.</p>
   <p style="margin-top:14px"><b>Open to entry-level Data Analyst, Operations Analyst and Business Operations roles.</b> <a href="#contact">Let's connect.</a></p>
   <div class="stats">
-    <div class="stat"><b>5</b>end-to-end analytics projects</div>
+    <div class="stat"><b>6</b>end-to-end analytics projects</div>
     <div class="stat"><b>₦17.1M</b>revenue analysed in one dashboard</div>
     <div class="stat"><b>50%</b>faster execution through automation</div>
   </div>
@@ -114,6 +122,60 @@ footer{text-align:center;color:var(--muted);padding:30px 20px;border-top:1px sol
   <h2>Projects</h2>
   <p class="sub">Full details and files are on GitHub.</p>
   <div class="grid">
+  <div class="card">
+    <div class="tools">SQL (PostgreSQL)</div>
+    <h3>Olist E-Commerce Diagnostic: Late Deliveries and Low Ratings</h3>
+    <ul>
+      <li>Analysed 99,441 orders (R$13.5M) to calculate on-time delivery (90.3%), average delay (3.2 days) and customer satisfaction (4.09 / 5.0), metrics sellers were not tracking.</li>
+      <li>Traced 57% of 1-star reviews to late deliveries, and 42% of late deliveries to 3 product categories and 2 states.</li>
+      <li>Recommended category delivery promises, seller SLA tracking and a delivery and review dashboard (estimated ~18% reduction in late deliveries).</li>
+    </ul>
+  </div>
+  <div class="card">
+    <div class="tools">SQL (PostgreSQL)</div>
+    <h3>FMCG Distribution Diagnostic: Stockouts and Late Deliveries</h3>
+    <ul>
+      <li>Analysed 20,000 simulated order lines (₦3.57B) to calculate stockout rate (13.8%), on-time delivery (79.6%) and OTIF (68.6%), metrics management was not tracking.</li>
+      <li>Traced 54% of ₦204.5M in lost sales to one SKU, and 69% of expired stock to Dairy.</li>
+      <li>Recommended route fixes, safety-stock and reorder-point rules, FEFO picking and an OTIF dashboard (estimated ~₦141M annual impact).</li>
+    </ul>
+  </div>
+  <div class="card">
+    <div class="tools">Excel · Power Query · Power Pivot · DAX</div>
+    <h3>GiftnBoxes Multi-Channel Performance Dashboard</h3>
+    <ul>
+      <li>Modelled 1,000 orders in a star schema with custom DAX KPIs.</li>
+      <li>Analysed ₦17.1M revenue, ₦17,130 average order value and 5.53-day average fulfilment.</li>
+      <li>Found seasonal peaks (Feb, Aug, Nov) and peak order hours (07:00, 19:00); recommended inventory pre-loading and aligned support hours.</li>
+    </ul>
+  </div>
+  <div class="card">
+    <div class="tools">Power BI · Power Query · DAX</div>
+    <h3>Alberto's Pastries and Bakery Sales Dashboard</h3>
+    <ul>
+      <li>Built an interactive dashboard for sales, profit, growth and target attainment.</li>
+      <li>Found demand highly seasonal, with the top 3 countries making up about 46% of units.</li>
+      <li>Recommended seasonal inventory planning, a backup supply plan and product bundling.</li>
+    </ul>
+  </div>
+  <div class="card">
+    <div class="tools">SQL (PostgreSQL) · Power BI</div>
+    <h3>Customer and Order Data Cleaning</h3>
+    <ul>
+      <li>Audited a raw sales dataset and found 8 data quality issues: duplicates, mixed date formats, text-based amounts, negative values and orphan orders.</li>
+      <li>Built a repeatable three-script pipeline: audit, cleaning, analysis.</li>
+      <li>Produced analysis-ready tables and analysed sales by city and month.</li>
+    </ul>
+  </div>
+  <div class="card">
+    <div class="tools">Power BI · Power Query · DAX</div>
+    <h3>Transactional Sales Data Cleaning, 2016–2019</h3>
+    <ul>
+      <li>Cleaned and combined four yearly sales files into one star-schema model, fixing duplicates, mixed data and text-based dates and amounts.</li>
+      <li>Created date, product and customer tables and DAX measures for analysis-ready reporting.</li>
+    </ul>
+  </div>
+  </div>
     <div class="card">
       <div class="tools">SQL (PostgreSQL) · Power BI</div>
       <h3>Customer and Order Data Cleaning</h3>
