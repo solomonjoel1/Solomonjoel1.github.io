@@ -45,16 +45,23 @@ I hold a BSc in Economics and spent a year as a marketing manager, running SEO, 
 
 ---
 
-## Portfolio
+## Projects
 
-### 📊 Marketing Performance Dashboard
-[One-line problem → what you built → insight found] · [View project](#)
+<div id="project-list"></div>
 
-### 🇳🇬 Nigerian Economic Data Analysis (NBS / CBN)
-[One-line problem → what you analysed → insight found] · [View project](#)
-
-### 🧮 APEX Scoring Model Case Study
-A two-stage classification framework for scoring Solana tokens. [Method → outcome] · [View project](#)
+<script>
+fetch("https://api.github.com/users/solomonjoel1/repos?per_page=100&sort=updated")
+  .then(r => r.json())
+  .then(repos => {
+    const shown = repos.filter(r => !r.fork && r.topics?.includes("portfolio"));
+    document.getElementById("project-list").innerHTML = shown.map(r => `
+      <div style="border:1px solid #ddd;border-radius:8px;padding:16px;margin:12px 0">
+        <h3>${r.name.replace(/-/g, " ")}</h3>
+        <p>${r.description ?? ""}</p>
+        <a href="${r.html_url}">View on GitHub</a>
+      </div>`).join("");
+  });
+</script>
 
 ---
 
