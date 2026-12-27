@@ -37,6 +37,7 @@ h2::after{content:"";display:block;width:48px;height:3px;background:var(--accent
 .card p,.card li{color:var(--muted);font-size:.93rem}
 .card ul{padding-left:18px;margin-top:8px}
 .card .tools{color:var(--accent);font-size:.8rem;margin-bottom:8px}
+.card .links{display:flex;gap:16px;margin-top:14px;font-size:.9rem;font-weight:600}
 .timeline{border-left:2px solid var(--line);padding-left:20px}
 .timeline .card{margin-bottom:16px}
 .date{color:var(--accent);font-size:.82rem}
@@ -81,7 +82,7 @@ footer{text-align:center;color:var(--muted);padding:30px 20px;border-top:1px sol
   <p style="margin-top:14px">I have proven technical skill across Excel, SQL and Power BI, with practical experience managing business operations. I'm strong at cleaning and structuring data, cross-referencing large datasets and tracking operational KPIs. I communicate well and simplify technical ideas for non-technical audiences through reports and storytelling.</p>
   <p style="margin-top:14px"><b>Open to entry-level Data Analyst, Operations Analyst and Business Operations roles.</b> <a href="#contact">Let's connect.</a></p>
   <div class="stats">
-    <div class="stat"><b>6</b>end-to-end analytics projects</div>
+    <div class="stat"><b>7</b>end-to-end analytics projects</div>
     <div class="stat"><b>₦17.1M</b>revenue analysed in one dashboard</div>
     <div class="stat"><b>50%</b>faster execution through automation</div>
   </div>
@@ -121,6 +122,19 @@ footer{text-align:center;color:var(--muted);padding:30px 20px;border-top:1px sol
   <h2>Projects</h2>
   <p class="sub">Full details and files are on GitHub.</p>
   <div class="grid">
+  <div class="card">
+    <div class="tools">Power BI · Power Query · DAX · Python</div>
+    <h3>Inventory Control Dashboard: Stock-Outs, Dead Stock and Restock Alerts</h3>
+    <ul>
+      <li>Built a 4-page Power BI dashboard on synthetic e-commerce data (120 products, 10 categories, 8 suppliers) that classifies stock as Out, Low, OK or Overstocked and calculates days of cover.</li>
+      <li>Flagged 13 stock-outs, 21 low-stock alerts and 3 best sellers at risk, with about $14K weekly revenue at risk and about $36K tied up in dead stock.</li>
+      <li>Wrote DAX for suggested order quantities, restock priority and plain-English reorder alerts, plus a Python script that generates and reconciles the data.</li>
+    </ul>
+    <div class="links">
+      <a href="projects/inventory-control-dashboard.html">Project page →</a>
+      <a href="https://github.com/solomonjoel1/power-bi-inventory-control-dashboard">GitHub →</a>
+    </div>
+    </div>
   <div class="card">
     <div class="tools">SQL (PostgreSQL)</div>
     <h3>Olist E-Commerce Diagnostic: Late Deliveries and Low Ratings</h3>
