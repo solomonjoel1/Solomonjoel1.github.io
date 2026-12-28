@@ -1,1 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Olist E-Commerce Diagnostic: Late Deliveries and Low Ratings | Joel Solomon</title>
+<meta name="description" content="SQL analysis of 99,441 Olist orders linking late deliveries to low customer ratings, with recommendations to cut late deliveries.">
+<link rel="stylesheet" href="../assets/project.css">
+</head>
+<body>
 
+<nav>
+  <a class="brand" href="../index.html#home">Joel Solomon</a>
+  <a href="../index.html#about">About</a>
+  <a href="../index.html#expertise">Expertise</a>
+  <a href="../index.html#experience">Experience</a>
+  <a href="../index.html#projects">Projects</a>
+  <a href="../index.html#skills">Skills</a>
+  <a href="../index.html#education">Education</a>
+  <a href="../index.html#contact">Contact</a>
+</nav>
+
+<section class="hero">
+  <span class="badge">SQL (PostgreSQL) · Public dataset</span>
+  <h1>Olist E-Commerce Diagnostic: Late Deliveries and Low Ratings</h1>
+  <p>A SQL analysis of 99,441 orders from the public Olist Brazilian e-commerce dataset. It measures delivery performance and customer satisfaction, and traces late deliveries and 1-star reviews to their causes.</p>
+  <div class="tags"><span>SQL</span><span>PostgreSQL</span><span>Root Cause Analysis</span><span>Operations Analytics</span></div>
+  <a class="btn primary" href="https://github.com/solomonjoel1/Olist-ecommerce-operations-analysis">View on GitHub</a>
+  <a class="btn ghost" href="../index.html#projects">All Projects</a>
+</section>
+
+<section>
+  <h2>The Problem</h2>
+  <p class="sub">Sellers were not tracking the metrics that drive customer satisfaction.</p>
+  <p>Late deliveries and low ratings were visible only as complaints. The goal was to measure on-time delivery, average delay and satisfaction, find where late orders come from, and show how lateness affects reviews.</p>
+</section>
+
+<section>
+  <h2>Key Results</h2>
+  <div class="stats">
+    <div class="stat"><b>99,441</b>orders analysed (R$13.5M)</div>
+    <div class="stat"><b>90.3%</b>on-time delivery</div>
+    <div class="stat"><b>3.2 days</b>average delay</div>
+    <div class="stat"><b>4.09 / 5</b>customer satisfaction</div>
+    <div class="stat"><b>57%</b>of 1-star reviews linked to late deliveries</div>
+    <div class="stat"><b>42%</b>of late deliveries from 3 categories and 2 states</div>
+  </div>
+</section>
+
+<section>
+  <h2>How I Did It</h2>
+  <ol style="margin-top:16px">
+    <li>Loaded the Olist order data into PostgreSQL.</li>
+    <li>Calculated delivery and satisfaction KPIs: on-time rate, average delay and average review score.</li>
+    <li>Linked late deliveries to review scores to measure the effect of lateness on ratings.</li>
+    <li>Broke late deliveries down by product category and state to find where the problem is concentrated.</li>
+    <li>Turned the findings into recommendations with an estimated impact.</li>
+  </ol>
+</section>
+
+<section>
+  <h2>What I Found</h2>
+  <div class="grid" style="margin-top:20px">
+    <div class="card"><h3>Lateness drives bad reviews</h3><p>57% of 1-star reviews came from late deliveries, so delivery performance is a direct driver of customer ratings.</p></div>
+    <div class="card"><h3>The problem is concentrated</h3><p>42% of late deliveries came from just 3 product categories and 2 states, which makes it fixable.</p></div>
+    <div class="card"><h3>Unmeasured performance</h3><p>On-time delivery (90.3%) and average delay (3.2 days) were metrics sellers were not tracking.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Recommendations</h2>
+  <div class="grid" style="margin-top:20px">
+    <div class="card"><h3>Category delivery promises</h3><p>Set realistic delivery dates for high-risk categories so customers see honest estimates.</p></div>
+    <div class="card"><h3>Seller SLA tracking</h3><p>Track seller shipping performance against agreed service levels.</p></div>
+    <div class="card"><h3>Delivery and review dashboard</h3><p>Monitor late deliveries and review scores together, by category and state.</p></div>
+  </div>
+  <div class="note">Estimated impact: about an 18% reduction in late deliveries. This is a projection based on the analysis, not a measured result.</div>
+</section>
+
+<section>
+  <h2>Limitations</h2>
+  <div class="card" style="margin-top:20px">
+    <ul>
+      <li>Public, historical dataset, so no live data or seller feedback.</li>
+      <li>The impact figure is an estimate.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Let's Talk</h2>
+  <p class="sub">Need delivery or operations data analysed?</p>
+  <a class="btn primary" href="mailto:solomonjoel104@gmail.com?subject=Operations%20Analysis">Send an Email</a>
+  <a class="btn ghost" href="https://github.com/solomonjoel1/Olist-ecommerce-operations-analysis">GitHub Repository</a>
+  <a class="btn ghost" href="https://www.linkedin.com/in/joel-solomon-270b23281">LinkedIn</a>
+</section>
+
+<footer>© 2026 Joel Solomon · <a href="../index.html#projects">Back to projects</a></footer>
+</body>
+</html>
