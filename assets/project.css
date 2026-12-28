@@ -46,6 +46,7 @@ h2::after{content:"";display:block;width:48px;height:3px;background:var(--accent
 .card ul{padding-left:18px;margin-top:8px}
 .card .tools{color:var(--accent);font-size:.8rem;margin-bottom:8px}
 .card .links{display:flex;gap:16px;margin-top:14px;font-size:.9rem;font-weight:600}
+.card .thumb{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;border:1px solid var(--line);margin-bottom:14px}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
 .timeline{border-left:2px solid var(--line);padding-left:20px}
 .timeline .card{margin-bottom:16px}
