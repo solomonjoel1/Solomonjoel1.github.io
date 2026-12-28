@@ -1,1 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FMCG Distribution Diagnostic: Stockouts and Late Deliveries | Joel Solomon</title>
+<meta name="description" content="SQL validation of 20,000 simulated FMCG order lines: stockout rate, on-time delivery and OTIF, with root causes and recommendations.">
+<link rel="stylesheet" href="../assets/project.css">
+</head>
+<body>
 
+<nav>
+  <a class="brand" href="../index.html#home">Joel Solomon</a>
+  <a href="../index.html#about">About</a>
+  <a href="../index.html#expertise">Expertise</a>
+  <a href="../index.html#experience">Experience</a>
+  <a href="../index.html#projects">Projects</a>
+  <a href="../index.html#skills">Skills</a>
+  <a href="../index.html#education">Education</a>
+  <a href="../index.html#contact">Contact</a>
+</nav>
+
+<section class="hero">
+  <span class="badge">SQL (PostgreSQL) · Simulated data</span>
+  <h1>FMCG Distribution Diagnostic: Stockouts and Late Deliveries</h1>
+  <p>A case study of a simulated FMCG distribution network. Management reported a 12% stockout rate and 78% on-time delivery. I validated those figures in SQL, found the root causes and proposed fixes.</p>
+  <div class="tags"><span>SQL</span><span>PostgreSQL</span><span>KPI Validation</span><span>Root Cause Analysis</span><span>Inventory Management</span></div>
+  <a class="btn primary" href="https://github.com/solomonjoel1/Case-Study-Cutting-Stockouts-and-Late-Deliveries-in-an-FMCG-Distribution-Network">View on GitHub</a>
+  <a class="btn ghost" href="../index.html#projects">All Projects</a>
+  <div class="note"><b>Data note:</b> the dataset is simulated (20,000 order lines, ₦3.57B). No real company data is used.</div>
+</section>
+
+<section>
+  <h2>The Problem</h2>
+  <p class="sub">Reported KPIs did not tell the full story.</p>
+  <p>Retail outlets were running out of stock and deliveries were arriving late, but the reported numbers could not show where the problem started or what it was costing. The goal was to check the figures against the raw orders, find the root causes and recommend fixes to improve product availability and cut lost sales.</p>
+</section>
+
+<section>
+  <h2>Reported vs Actual</h2>
+  <div class="stats">
+    <div class="stat"><b>13.8%</b>actual stockout rate (reported 12%)</div>
+    <div class="stat"><b>79.6%</b>actual on-time delivery (reported 78%)</div>
+    <div class="stat"><b>68.6%</b>OTIF, on time and in full</div>
+  </div>
+  <p style="margin-top:16px;color:var(--muted)">The reported figures were close, but the stockout rate was understated and OTIF, which combines on-time and in-full delivery, was not being reported at all.</p>
+</section>
+
+<section>
+  <h2>What I Found</h2>
+  <div class="stats">
+    <div class="stat"><b>20,000</b>order lines analysed (₦3.57B)</div>
+    <div class="stat"><b>₦204.5M</b>lost sales from stockouts</div>
+    <div class="stat"><b>54%</b>of lost sales from one SKU</div>
+    <div class="stat"><b>69%</b>of expired stock in Dairy</div>
+  </div>
+  <div class="grid" style="margin-top:20px">
+    <div class="card"><h3>Lost sales are concentrated</h3><p>Over half of the ₦204.5M in lost sales traces to a single SKU, so fixing one product's availability has outsized impact.</p></div>
+    <div class="card"><h3>Expiry waste is concentrated</h3><p>69% of expired stock sits in Dairy, a short-shelf-life category that needs stricter stock rotation.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>How I Did It</h2>
+  <ol style="margin-top:16px">
+    <li>Loaded the simulated order lines into PostgreSQL.</li>
+    <li>Recalculated stockout rate, on-time delivery and OTIF from the raw orders.</li>
+    <li>Compared the results with the reported figures.</li>
+    <li>Traced lost sales and expired stock to SKUs and categories to find the root causes.</li>
+    <li>Quantified the impact and wrote recommendations.</li>
+  </ol>
+</section>
+
+<section>
+  <h2>Recommendations</h2>
+  <div class="grid" style="margin-top:20px">
+    <div class="card"><h3>Route fixes</h3><p>Address the delivery routes behind late and incomplete orders.</p></div>
+    <div class="card"><h3>Safety stock and reorder points</h3><p>Set rules for the high-impact SKUs so they are replenished before they run out.</p></div>
+    <div class="card"><h3>FEFO picking</h3><p>Use first-expired-first-out picking to reduce expired stock, starting with Dairy.</p></div>
+    <div class="card"><h3>OTIF dashboard</h3><p>Track OTIF, stockouts and on-time delivery together so problems show up early.</p></div>
+  </div>
+  <div class="note">Estimated impact: about ₦141M a year. This is a projection from the simulated data, not a measured result.</div>
+</section>
+
+<section>
+  <h2>Limitations</h2>
+  <div class="card" style="margin-top:20px">
+    <ul>
+      <li>Simulated data, so the results show the method, not a real company.</li>
+      <li>The impact figure is an estimate.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Let's Talk</h2>
+  <p class="sub">Want your stockouts and delivery performance checked against your own data?</p>
+  <a class="btn primary" href="mailto:solomonjoel104@gmail.com?subject=Operations%20Analysis">Send an Email</a>
+  <a class="btn ghost" href="https://github.com/solomonjoel1/Case-Study-Cutting-Stockouts-and-Late-Deliveries-in-an-FMCG-Distribution-Network">GitHub Repository</a>
+  <a class="btn ghost" href="https://www.linkedin.com/in/joel-solomon-270b23281">LinkedIn</a>
+</section>
+
+<footer>© 2026 Joel Solomon · <a href="../index.html#projects">Back to projects</a></footer>
+</body>
+</html>
