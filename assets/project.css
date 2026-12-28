@@ -3,18 +3,34 @@
 html{scroll-behavior:smooth}
 body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
 a{color:var(--accent);text-decoration:none}
+
+/* Navigation */
 nav{position:sticky;top:0;z-index:10;background:rgba(10,17,40,.95);border-bottom:1px solid var(--line);display:flex;gap:18px;padding:14px 20px;overflow-x:auto;white-space:nowrap}
 nav a{color:var(--muted);font-size:.9rem}
 nav a:hover{color:var(--accent)}
 nav .brand{color:var(--text);font-weight:700;margin-right:auto}
-section{max-width:960px;margin:0 auto;padding:40px 20px}
+
+/* Layout */
+section{max-width:960px;margin:0 auto;padding:56px 20px}
 h2{font-size:1.6rem;margin-bottom:8px}
 h2::after{content:"";display:block;width:48px;height:3px;background:var(--accent);margin-top:8px;border-radius:2px}
 .sub{color:var(--muted);margin:14px 0 24px}
+
+/* Hero (project pages) */
 .hero{padding-top:60px}
 .badge{display:inline-block;border:1px solid var(--line);color:var(--accent);padding:4px 12px;border-radius:20px;font-size:.8rem;margin-bottom:16px}
 .hero h1{font-size:clamp(1.6rem,5vw,2.4rem);line-height:1.25;margin-bottom:14px}
 .hero p{color:var(--muted);max-width:680px}
+
+/* Hero (home page overrides) */
+#home.hero{padding-top:70px}
+#home.hero h1{font-size:clamp(1.8rem,6vw,2.8rem);line-height:1.2}
+#home.hero p{max-width:640px}
+.hero-inner{display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap-reverse}
+.hero-text{flex:1 1 340px}
+.avatar{width:180px;height:180px;border-radius:50%;object-fit:cover;border:3px solid var(--accent)}
+
+/* Components */
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
 .tags span{background:var(--bg2);border:1px solid var(--line);padding:4px 12px;border-radius:6px;font-size:.85rem}
 .btn{display:inline-block;padding:11px 22px;border-radius:8px;font-weight:600;margin:6px 8px 0 0}
@@ -28,6 +44,12 @@ h2::after{content:"";display:block;width:48px;height:3px;background:var(--accent
 .card h3{font-size:1.05rem;margin-bottom:6px}
 .card p,.card li{color:var(--muted);font-size:.93rem}
 .card ul{padding-left:18px;margin-top:8px}
+.card .tools{color:var(--accent);font-size:.8rem;margin-bottom:8px}
+.card .links{display:flex;gap:16px;margin-top:14px;font-size:.9rem;font-weight:600}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.timeline{border-left:2px solid var(--line);padding-left:20px}
+.timeline .card{margin-bottom:16px}
+.date{color:var(--accent);font-size:.82rem}
 .note{border:1px solid var(--line);border-left:3px solid var(--accent);background:var(--bg2);padding:12px 16px;border-radius:8px;color:var(--muted);font-size:.93rem;margin-top:18px}
 .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
 figure img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--line)}
